@@ -143,3 +143,166 @@ td {
 .data-anggota tr:nth-child(even) {
     background-color: #f0f7f2;
 }
+
+/* Hyperlink Navigasi */
+.link-navigasi {
+    display: inline-block;
+    background-color: #2e7d32;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+.link-navigasi:hover {
+    background-color: #1b5e20;
+    color: white;
+}
+
+/* Posisi Hyperlink */
+.navigasi {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* TOMBOL HAPUS */
+.btn-hapus {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-hapus:hover {
+    background-color: #b71c1c;
+}
+
+/* TABEL RESPONSIF */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* DATA KOSONG */
+.empty-data {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+/* TOMBOL HAPUS */
+.btn-hapus {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-hapus:hover {
+    background-color: #b71c1c;
+}
+
+/* TABEL RESPONSIF */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* DATA KOSONG */
+.empty-data {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* RESPONSIVE MOBILE */
+@media screen and (max-width: 600px) {
+    body {
+        margin: 15px;
+    }
+
+    .data-anggota {
+        width: 100%;
+        padding: 15px;
+    }
+
+    table {
+        min-width: 800px;
+    }
+
+    h1, h2 {
+        font-size: 22px;
+    }
+}
+
+/* TOMBOL AKSI EDIT DAN HAPUS */
+.aksi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* TOMBOL EDIT */
+.btn-edit {
+    display: inline-block;
+    background-color: #28784f;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-edit:hover {
+    background-color: #245c42;
+}
+
+/* FORM HAPUS */
+.aksi form {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+/* HALAMAN EDIT ANGGOTA */
+.form-edit {
+    width: 450px;
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #b8d5c2;
+    border-radius: 10px;
+}
+
+/* TOMBOL UPDATE */
+.btn-update {
+    background-color: #28784f;
+    color: white;
+    padding: 11px 20px;
+    border: 1px solid #28784f;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-update:hover {
+    background-color: #245c42;
+}

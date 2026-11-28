@@ -14,6 +14,7 @@ if (isset($_GET['status']) && $_GET['status'] == "sukses") {
 <html lang="id">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form Pendaftaran Anggota</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -60,7 +61,12 @@ if (isset($_GET['status']) && $_GET['status'] == "sukses") {
 
         <button type="submit">Daftar Anggota</button>
 
-    </form>
+        <div class="navigasi">
+            <a href="data_anggota.php" class="link-navigasi">
+                Lihat Data Anggota
+            </a>
+        </div>
 
+    </form>
 </body>
 </html>
