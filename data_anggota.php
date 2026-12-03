@@ -3,7 +3,11 @@
 // Nama : Naufal Basyirul Wafir Thoriq
 // Pertemuan 11 dan 12
 
+session_start();
+
+echo $_SESSION['username'];
 require_once __DIR__ . "/koneksi.php";
+require_once __DIR__ . "/auth.php";
 
 if (!isset($koneksi)) {
     die("Koneksi database belum tersedia.");
@@ -107,6 +111,9 @@ $jumlah_data = mysqli_num_rows($result);
     <div class="navigasi">
         <a href="form_anggota.php" class="link-navigasi">
             + Tambah Data Anggota
+        </a>
+        <a href="logout.php" class="link-navigasi">
+            Logout
         </a>
     </div>
 

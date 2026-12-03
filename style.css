@@ -306,3 +306,62 @@ td {
 .btn-update:hover {
     background-color: #245c42;
 }
+
+/* HALAMAN LOGIN ADMIN */
+.login-container {
+    width: 350px;
+    max-width: 90%;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #b8d5c2;
+    border-radius: 10px;
+}
+
+/* JUDUL LOGIN */
+.login-container h2 {
+    color: #245c42;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* LABEL LOGIN */
+.login-container label {
+    color: #245c42;
+    font-weight: bold;
+}
+
+/* INPUT LOGIN */
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+    border: 1px solid #b8c9bd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* TOMBOL LOGIN */
+.login-container button {
+    width: 100%;
+    background-color: #28784f;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #245c42;
+}
+
+/* PESAN LOGIN */
+.login-container .pesan {
+    text-align: center;
+    color: red;
+    font-size: 14px;
+}
